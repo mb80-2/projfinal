@@ -1,0 +1,10 @@
+{
+  "k_constant": 0.6246531711602065,
+  "switches": [],
+  "total_flows": 0,
+  "controller_info": {
+    "type": "Ryu",
+    "version": "4.34",
+    "openflow_version": "1.3"
+  }
+}

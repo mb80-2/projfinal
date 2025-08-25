@@ -1,0 +1,5 @@
+ryu>=4.34
+eventlet>=0.30.0
+routes>=2.4.1
+WebOb>=1.8.0
+paramiko>=2.7.0
